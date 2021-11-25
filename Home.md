@@ -16,9 +16,9 @@ At this time, model and texture map has been supplied only for the Z-Comm Item.
 Currently in works:
 - [x] Z-Comm Base Texture and Model
 - [ ] Z-Type Communications Device Charm Appliance Base Texture and Model
-- [ ] Z-Type Communications Device Cover Base Texture and Model
+- [x] Z-Type Communications Device Cover Base Texture and Model
 - [ ] Z-Type Communications Device Module
-- [ ] Resource Pack for Nightingale
+- [x] Resource Pack for Nightingale
 
 ## How to make your own Custom Texture
 To begin with anything, it is **HIGHLY** recommended that you download and install [Blockbench](https://www.blockbench.net) and join their discord if you need any help with your projects (available on their homepage).
