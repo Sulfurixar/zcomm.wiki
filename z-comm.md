@@ -34,7 +34,7 @@ If any questions arise, make sure to ask people over at the Blockbench discord. 
 
 Once you have finished your model, save it as a json file in ``models/custom/[your user handle]``.
 
-Step 6) Creating your custom Z-Comm and Cover
+## Step 6) Creating your custom Z-Comm and Cover
 Now, if you didn't alter how the textures map onto your models, then you'll have it easy, as the texture for a Z-Comm and cover has been made to map exactly.
 
 In ``models/custom/[your user handle]`` create a new json file such as ``mycommv1.json``
