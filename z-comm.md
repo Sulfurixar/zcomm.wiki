@@ -51,7 +51,7 @@ In a similar way, we need to make the cover item ``mycoverv1.json``.
 
 Make sure to have ``casing_parent`` rather than ``comm_parent`` on it.
 
-Alright, now that the models are done, we can finally make the accessible.
+Alright, now that the models are done, we can finally make them accessible.
 For this reason you want to have ``comm.json`` and ``casing.json`` to be in ``models/item``.
 
 ![](https://imgur.com/7eKas0W.png)
