@@ -3,6 +3,7 @@
 This mod was created with the intention of relying heavily on user creation. Meaning, other than the bare basics to use this mod have been supplied.
 
 The base mod (currently) comes with three functional items and one WIP item:
+
 Functional Items:
 - Z-Comm
 - Z-Type Communications Device Charm Appliance
